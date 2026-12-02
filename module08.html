@@ -1,57 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" >
-  <meta name="viewport" content="width=device-width, initial-scale=1" >
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>module08.</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div style="margin: 72px;">
-        <img src="images/spotify_signup.png" alt="Spotify Signup" width="1000" class="logo">
-        <h1>Spotify Sign Up</h1>
-        <p> In honour of Spotify Wrapped Season! </p>
-        <div style="display: flex; justify-content: flex-start;gap: 24px;">
-        <h2> 3. Describe the System </h2>
-        <p> Spotify is a streaming service that provides users with on-demand access to songs, podcasts, music videos, and audiobooks across web and mobile devices. Users reach the data entry point when they click "Sign up" on the main site or player interface to start a free or paid account using their email address or an Apple account. The purpose of the multi-step data entry is so users have individual accounts which helps Spotify verify the user's age and collect basic details like their username, password, and is able to personalize a users home feed. </p> </div>
-<div style="display: flex; justify-content: flex-start;gap: 24px;">
-    <h2> 4.Identify the Data Collected</h2>
-    <div>
-    <li> Email address/ Apple ID </li>
-    <li> Password </li>
-    <li> Profile Name </li>
-    <li> Date of Birth </li>    
-    <li> Gender </li>
-    <li> Captcha Verification </li>
-    <li> Terms and Conditions Agreement </li>
-    <li> IP address and approximate geographic location </li>
-    <li> Device information (e.g., operating system, browser type) </li>
-    <li> Songs, music videos, podcasts, and audiobooks played, skipped, or replayed </li>
-    <li> Search queries and interactions with the Spotify platform </li>
-    <li> Payment information (for premium subscriptions) </li>
-    <li> Time spent listening or watching per session </li>
-    <li> Home feed clicks, search queries, and playlists created</li>
-     </div>
-</div>
-<div style="display: flex; justify-content: flex-start;gap: 24px;">
-    <div>
-    <div>
-    <h2> 5. Database Structure </h2>
-    <p> Primary Table: Profiles</p>
-    <img src="images/module08table1.png" alt="Database Structure" width="800" class="logo">
-    </div>
-    <div>
-    <p> Secondary Table: Playlists</p>
-    <img src="images/module08table2.png" alt="Database Structure" width="1000" class="logo">
-    </div>
-    </div>
+  <div style="margin: 72px;">
+    <h1>Spotify Sign Up</h1>
+
+    <img src="images/spotify_signup.png" alt="Spotify Signup" width="1000" class="logo">
+    <p>In honour of Spotify Wrapped Season!</p>
+
+    <div style="display: flex; justify-content: flex-start; gap: 24px;">
+      <h2>3. Describe the System</h2>
+      <p>Spotify is a streaming service that provides users with on-demand access to songs, podcasts, music videos, and audiobooks across web and mobile devices. Users reach the data entry point when they click "Sign up" on the main site or player interface to start a free or paid account using their email address or an Apple account. The purpose of the multi-step data entry is so users have individual accounts which helps Spotify verify the user's age and collect basic details like their username, password, and is able to personalize a users home feed.</p>
     </div>
 
-<div style="display: flex; justify-content: flex-start;gap: 24px;">
-    <div>
-    <h2> 6. Ethical Analysis </h2>
-    <p>Two ethical concerns I have with Spotify are data minimization and location privacy. This shows up in how much data they're collecting since when you're logging in, you need your IP address which reveals your general location, along with demographic info (how does my being a woman affect my music listening experience?). I also feel that collecting more personal details than the app needs to stream audio/videos creates unnecessary privacy risks for users. For example, if the company were ever hacked and attackers stole users login info with their location, personal profile credit card information, that can lead to dangerous situations for the user.</p>
-    
+    <div style="display: flex; justify-content: flex-start; gap: 24px;">
+      <h2>4. Identify the Data Collected</h2>
+      <ul>
+        <li>Email address/ Apple ID</li>
+        <li>Password</li>
+        <li>Profile Name</li>
+        <li>Date of Birth</li>
+        <li>Gender</li>
+        <li>Captcha Verification</li>
+        <li>Terms and Conditions Agreement</li>
+        <li>IP address and approximate geographic location</li>
+        <li>Device information (e.g., operating system, browser type)</li>
+        <li>Songs, music videos, podcasts, and audiobooks played, skipped, or replayed</li>
+        <li>Search queries and interactions with the Spotify platform</li>
+        <li>Payment information (for premium subscriptions)</li>
+        <li>Time spent listening or watching per session</li>
+        <li>Home feed clicks, search queries, and playlists created</li>
+      </ul>
     </div>
+
+    <div style="display: flex; justify-content: flex-start; gap: 24px;">
+      <div>
+        <div>
+          <h2>5. Database Structure</h2>
+            <p>The profile_id field relates to the playlist table because it is the primary key in the profiles table and a foreign key in the playlists table, where one user profile can own multiple playlists.</p>
+          <p>Primary Table: Profiles</p>
+          <img src="images/module08table1.png" alt="Primary Table: Profiles" width="800" class="logo">
+        </div>
+        <div>
+          <p>Secondary Table: Playlists</p>
+          <img src="images/module08table2.png" alt="Secondary Table: Playlists" width="1000" class="logo">
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; justify-content: flex-start; gap: 24px;">
+      <div>
+        <h2>6. Ethical Analysis</h2>
+        <p>Two ethical concerns I have with Spotify are data minimization and location privacy. This shows up in how much data they're collecting since when you're logging in, you need your IP address which reveals your general location, along with demographic info (how does my being a woman affect my music listening experience?). I also feel that collecting more personal details than the app needs to stream audio/videos creates unnecessary privacy risks for users. For example, if the company were ever hacked and attackers stole users login info with their location, personal profile credit card information, that can lead to dangerous situations for the user.</p>
+      </div>
+    </div>
+
+    <div style="display: flex; justify-content: flex-start; gap: 24px;">
+      <div>
+        <h2>7. Recommendations</h2>
+        <ul>
+          <li>I would recommend that Spotify create a much more private version option where users can simply not add personal information (maybe minus their credit/debit card).</li>
+          <li>Implementing a 2FA would also help protect users from hackers and attackers keeping their pre-existing information secure.</li>
+          <li>Finally I think allowing users to go in a ghost mode where there is no way for the company or others to see where the user is using their app from.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
